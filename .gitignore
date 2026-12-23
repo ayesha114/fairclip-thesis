@@ -1,0 +1,10 @@
+data/
+outputs/
+__pycache__/
+*.pt
+*.pth
+*.part
+*.npz
+*.sig
+.venv/
+.env

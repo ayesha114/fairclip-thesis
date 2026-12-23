@@ -1,0 +1,24 @@
+{
+ "name": "FS_ViT-B_32_age_s42",
+ "fairface": {
+  "maxskew": {
+   "eq_opp": 0.6375424308837634
+  },
+  "ndkl": {
+   "eq_opp": 0.40268646549170845
+  }
+ },
+ "imagenetv2_top1": 55.730000000000004,
+ "imagenetv2_top5": 83.2,
+ "flickr": {
+  "txt_r1": 77.6,
+  "txt_r5": 95.0,
+  "txt_r10": 98.0,
+  "txt_r_mean": 90.2,
+  "img_r1": 58.24,
+  "img_r5": 83.42,
+  "img_r10": 89.82,
+  "img_r_mean": 77.16,
+  "r_mean": 83.68
+ }
+}

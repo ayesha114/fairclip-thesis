@@ -1,0 +1,12 @@
+# Versions of the thesis runs (Python 3.14, CUDA 13.2). Other recent versions of PyTorch should work;
+# the exact numbers then differ slightly.
+torch==2.15.0
+torchvision==0.29.2
+clip @ git+https://github.com/openai/CLIP.git@d05afc436d78f1c48dc0dbf8e5980a9d471f35f6
+open_clip_torch==4.2.2
+imagenetv2_pytorch @ git+https://github.com/modestyachts/ImageNetV2_pytorch@14d4456c39fe7f02a665544dd9fc37c1a5f8b635
+numpy==2.5.5
+pandas==3.1.2
+pillow==13.0.0
+scikit-learn==1.9.1
+matplotlib==3.11.2

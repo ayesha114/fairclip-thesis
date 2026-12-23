@@ -1,0 +1,24 @@
+{
+ "name": "FS_ViT-L_14_gender_s42",
+ "fairface": {
+  "maxskew": {
+   "eq_opp": 0.14237317269467156
+  },
+  "ndkl": {
+   "eq_opp": 0.05676416222573214
+  }
+ },
+ "imagenetv2_top1": 69.47,
+ "imagenetv2_top5": 90.77,
+ "flickr": {
+  "txt_r1": 84.9,
+  "txt_r5": 96.8,
+  "txt_r10": 99.1,
+  "txt_r_mean": 93.59999999999998,
+  "img_r1": 64.12,
+  "img_r5": 86.64,
+  "img_r10": 91.66,
+  "img_r_mean": 80.80666666666666,
+  "r_mean": 87.20333333333332
+ }
+}

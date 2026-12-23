@@ -1,0 +1,25 @@
+{
+ "name": "ZHANG_ViT-L_14_gender",
+ "fairface": {
+  "maxskew": {
+   "eq_opp": 0.1422229800101829
+  },
+  "ndkl": {
+   "eq_opp": 0.05390289015048683
+  }
+ },
+ "facet": null,
+ "imagenetv2_top1": 69.41000000000001,
+ "imagenetv2_top5": 90.78,
+ "flickr": {
+  "txt_r1": 83.9,
+  "txt_r5": 97.1,
+  "txt_r10": 99.1,
+  "txt_r_mean": 93.36666666666667,
+  "img_r1": 64.26,
+  "img_r5": 86.5,
+  "img_r10": 91.66,
+  "img_r_mean": 80.80666666666666,
+  "r_mean": 87.08666666666667
+ }
+}

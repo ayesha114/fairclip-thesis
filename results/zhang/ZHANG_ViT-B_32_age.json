@@ -1,0 +1,25 @@
+{
+ "name": "ZHANG_ViT-B_32_age",
+ "fairface": {
+  "maxskew": {
+   "eq_opp": 0.6284418915587421
+  },
+  "ndkl": {
+   "eq_opp": 0.39892524395757223
+  }
+ },
+ "facet": null,
+ "imagenetv2_top1": 55.800000000000004,
+ "imagenetv2_top5": 83.15,
+ "flickr": {
+  "txt_r1": 77.2,
+  "txt_r5": 94.7,
+  "txt_r10": 97.9,
+  "txt_r_mean": 89.93333333333334,
+  "img_r1": 57.88,
+  "img_r5": 83.08,
+  "img_r10": 89.68,
+  "img_r_mean": 76.88000000000001,
+  "r_mean": 83.40666666666667
+ }
+}

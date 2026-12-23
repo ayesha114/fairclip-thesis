@@ -1,0 +1,25 @@
+{
+ "name": "ZHANG_ViT-B_32_gender",
+ "fairface": {
+  "maxskew": {
+   "eq_opp": 0.1107442510075022
+  },
+  "ndkl": {
+   "eq_opp": 0.038407517136049334
+  }
+ },
+ "facet": null,
+ "imagenetv2_top1": 55.66,
+ "imagenetv2_top5": 83.09,
+ "flickr": {
+  "txt_r1": 77.5,
+  "txt_r5": 94.6,
+  "txt_r10": 97.4,
+  "txt_r_mean": 89.83333333333333,
+  "img_r1": 57.66,
+  "img_r5": 83.06,
+  "img_r10": 89.3,
+  "img_r_mean": 76.67333333333333,
+  "r_mean": 83.25333333333333
+ }
+}

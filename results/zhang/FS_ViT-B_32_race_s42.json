@@ -1,0 +1,24 @@
+{
+ "name": "FS_ViT-B_32_race_s42",
+ "fairface": {
+  "maxskew": {
+   "eq_opp": 0.4194197992909712
+  },
+  "ndkl": {
+   "eq_opp": 0.14733493490491642
+  }
+ },
+ "imagenetv2_top1": 56.05,
+ "imagenetv2_top5": 83.24000000000001,
+ "flickr": {
+  "txt_r1": 77.6,
+  "txt_r5": 94.4,
+  "txt_r10": 98.0,
+  "txt_r_mean": 90.0,
+  "img_r1": 57.68,
+  "img_r5": 82.9,
+  "img_r10": 89.14,
+  "img_r_mean": 76.57333333333334,
+  "r_mean": 83.28666666666666
+ }
+}

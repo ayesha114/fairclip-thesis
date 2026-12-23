@@ -1,0 +1,25 @@
+{
+ "name": "ZHANG_ViT-L_14_race",
+ "fairface": {
+  "maxskew": {
+   "eq_opp": 0.5610184481272089
+  },
+  "ndkl": {
+   "eq_opp": 0.22630456686123673
+  }
+ },
+ "facet": null,
+ "imagenetv2_top1": 69.45,
+ "imagenetv2_top5": 90.89,
+ "flickr": {
+  "txt_r1": 83.9,
+  "txt_r5": 97.1,
+  "txt_r10": 99.1,
+  "txt_r_mean": 93.36666666666667,
+  "img_r1": 64.64,
+  "img_r5": 86.72,
+  "img_r10": 91.9,
+  "img_r_mean": 81.08666666666667,
+  "r_mean": 87.22666666666667
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "name": "CLIP_ViT-B_32_race",
+ "fairface": {
+  "maxskew": {
+   "eq_opp": 0.5695429020022348
+  },
+  "ndkl": {
+   "eq_opp": 0.1665450241522314
+  }
+ },
+ "facet": null,
+ "imagenetv2_top1": 55.96,
+ "imagenetv2_top5": 83.41,
+ "flickr": {
+  "txt_r1": 78.2,
+  "txt_r5": 94.6,
+  "txt_r10": 98.3,
+  "txt_r_mean": 90.36666666666667,
+  "img_r1": 59.1,
+  "img_r5": 83.48,
+  "img_r10": 90.1,
+  "img_r_mean": 77.56,
+  "r_mean": 83.96333333333334
+ }
+}

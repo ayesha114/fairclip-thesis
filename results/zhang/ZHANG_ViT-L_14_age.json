@@ -1,0 +1,25 @@
+{
+ "name": "ZHANG_ViT-L_14_age",
+ "fairface": {
+  "maxskew": {
+   "eq_opp": 0.6116017900464835
+  },
+  "ndkl": {
+   "eq_opp": 0.40051810837940044
+  }
+ },
+ "facet": null,
+ "imagenetv2_top1": 69.27,
+ "imagenetv2_top5": 90.82000000000001,
+ "flickr": {
+  "txt_r1": 84.4,
+  "txt_r5": 97.1,
+  "txt_r10": 99.1,
+  "txt_r_mean": 93.53333333333335,
+  "img_r1": 64.68,
+  "img_r5": 86.64,
+  "img_r10": 91.78,
+  "img_r_mean": 81.03333333333333,
+  "r_mean": 87.28333333333333
+ }
+}

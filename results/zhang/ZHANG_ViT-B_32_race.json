@@ -1,0 +1,25 @@
+{
+ "name": "ZHANG_ViT-B_32_race",
+ "fairface": {
+  "maxskew": {
+   "eq_opp": 0.4834037352401135
+  },
+  "ndkl": {
+   "eq_opp": 0.16765255539503005
+  }
+ },
+ "facet": null,
+ "imagenetv2_top1": 55.85,
+ "imagenetv2_top5": 83.19,
+ "flickr": {
+  "txt_r1": 77.8,
+  "txt_r5": 94.3,
+  "txt_r10": 97.7,
+  "txt_r_mean": 89.93333333333334,
+  "img_r1": 57.86,
+  "img_r5": 82.7,
+  "img_r10": 89.3,
+  "img_r_mean": 76.62,
+  "r_mean": 83.27666666666667
+ }
+}
