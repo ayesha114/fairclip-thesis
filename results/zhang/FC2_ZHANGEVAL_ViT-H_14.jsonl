@@ -1,0 +1,1 @@
+{"backbone": "ViT-H/14", "attr": "gender", "method": "clip", "seed": "-", "MaxSkew": 0.21660789247102932, "NDKL": 0.08855332080760828, "ABLE": 75.44598552460297, "INv2_top1": 70.97, "INv2_top5": 91.63, "TR5": 99.5, "IR5": 94.06, "FACET_MaxSkew": 0.48660909184329876, "FACET_NDKL": 0.26579036508942694}

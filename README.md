@@ -30,6 +30,7 @@ The thesis numbers can be read from the stored result files:
 ```bash
 python tools/compare.py --results results/fairclip --methods clip posthoc fairclip sens-k128
 python tools/compare.py --results results/fairclip --methods clip fairclip --dataset utkface
+python tools/compare.py --results results/no_fairness_terms --methods posthoc no-fair
 ```
 
 Expected means over four backbones, three attributes and three seeds (FairFace validation split):
@@ -70,6 +71,7 @@ An NVIDIA GPU is needed. Every script can be stopped and started again; finished
 | Ablation | `bash scripts/4_ablation.sh` | Section 6.9 |
 | Without fairness terms | `bash scripts/5_no_fairness_terms.sh` | Section 6.9.1 |
 | Figures and probes | `bash scripts/6_figures.sh` | Section 6.11 |
+| Prompt routing test | `source scripts/env.sh && python tools/eval_routing.py` | Section 6.8 |
 
 For a short run on the smallest backbone:
 
@@ -77,6 +79,10 @@ For a short run on the smallest backbone:
 BACKBONES="ViT-B/32" SEEDS="42" bash scripts/1_cache.sh
 BACKBONES="ViT-B/32" SEEDS="42" bash scripts/2_main.sh
 ```
+
+The ablation of the thesis uses seed 42 on all backbones and seeds 42, 123 and 456 on ViT-B/32. `ABL_SEEDS="42 123 456" bash scripts/4_ablation.sh` runs all three seeds everywhere.
+
+Prompt routing (`fairclip/routing.py`) uses a list of 48 English gender words.
 
 `SELECT=1 bash scripts/2_main.sh` repeats the choice of the loss weights. The choice uses only a held-out part of the training data; the stored outcome is `results/fairclip/best.json`.
 
@@ -102,9 +108,8 @@ environment/        full package list of the thesis machine
 
 - Demographic labels are perceived attributes given by annotators, and gender is binary in these datasets. Do not use the models to infer the attributes of a person.
 - FairCLIP lowers measured bias; it does not remove all bias. The gain is smaller for age, and it transfers only weakly to FACET.
-- The ablation uses seed 42; for ViT-B/32 the result files also hold seeds 123 and 456.
-- Prompt routing covers 48 English gender words.
-- The small Custom BaseCLIP model, used in the thesis only to check the data pipeline, is not part of this repository.
+
+The small Custom BaseCLIP model served only to check the data pipeline and is not included.
 
 ## Licence
 
