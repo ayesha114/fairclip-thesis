@@ -72,7 +72,6 @@ An NVIDIA GPU is needed. Every script can be stopped and started again; finished
 | Without fairness terms | `bash scripts/5_no_fairness_terms.sh` | Section 6.9.1 |
 | Prompt routing test | `bash scripts/7_routing.sh` | Section 6.8 |
 | Figures and probes | `bash scripts/6_figures.sh` | Section 6.11 |
-| Prompt routing test | `source scripts/env.sh && python tools/eval_routing.py` | Section 6.8 |
 
 For a short run on the smallest backbone:
 
@@ -80,8 +79,6 @@ For a short run on the smallest backbone:
 BACKBONES="ViT-B/32" SEEDS="42" bash scripts/1_cache.sh
 BACKBONES="ViT-B/32" SEEDS="42" bash scripts/2_main.sh
 ```
-
-The ablation of the thesis uses seed 42 on all backbones and seeds 42, 123 and 456 on ViT-B/32. `ABL_SEEDS="42 123 456" bash scripts/4_ablation.sh` runs all three seeds everywhere.
 
 Prompt routing (`fairclip/routing.py`) uses a list of 48 English gender words.
 
