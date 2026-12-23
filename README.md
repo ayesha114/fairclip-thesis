@@ -70,6 +70,7 @@ An NVIDIA GPU is needed. Every script can be stopped and started again; finished
 | All anchor weights | `bash scripts/3_anchor_weight.sh` | Section 6.7 |
 | Ablation | `bash scripts/4_ablation.sh` | Section 6.9 |
 | Without fairness terms | `bash scripts/5_no_fairness_terms.sh` | Section 6.9.1 |
+| Prompt routing test | `bash scripts/7_routing.sh` | Section 6.8 |
 | Figures and probes | `bash scripts/6_figures.sh` | Section 6.11 |
 | Prompt routing test | `source scripts/env.sh && python tools/eval_routing.py` | Section 6.8 |
 
@@ -104,12 +105,13 @@ zhang_comparison/   wrappers around the code of Zhang et al.
 environment/        full package list of the thesis machine
 ```
 
-## Limits
+## Notes
 
-- Demographic labels are perceived attributes given by annotators, and gender is binary in these datasets. Do not use the models to infer the attributes of a person.
+- The demographic labels are perceived attributes given by annotators, so the models should not be used to decide the gender, age or race of a real person.
 - FairCLIP lowers measured bias; it does not remove all bias. The gain is smaller for age, and it transfers only weakly to FACET.
-
-The small Custom BaseCLIP model served only to check the data pipeline and is not included.
+- `results/fairclip` holds the ablation with seed 42 on all backbones and with seeds 123 and 456 on ViT-B/32. `ABL_SEEDS="42 123 456" bash scripts/4_ablation.sh` runs all three.
+- `results/no_fairness_terms` holds the runs with λF = 0.
+<!-- The small Custom BaseCLIP model, used in the thesis only to check the data pipeline, is not part of this repository. -->
 
 ## Licence
 
